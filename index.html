@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>サブトラ - SubTora | サブスクリプション管理アプリ</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .container {
+      background: white;
+      border-radius: 20px;
+      padding: 60px 40px;
+      max-width: 600px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+    }
+    .logo { font-size: 48px; margin-bottom: 8px; }
+    h1 { font-size: 32px; color: #1a1a2e; margin-bottom: 4px; }
+    .subtitle { font-size: 16px; color: #6c63ff; font-weight: 600; margin-bottom: 24px; }
+    .description {
+      font-size: 16px;
+      color: #555;
+      line-height: 1.8;
+      margin-bottom: 32px;
+    }
+    .features {
+      text-align: left;
+      background: #f8f9ff;
+      border-radius: 12px;
+      padding: 24px 32px;
+      margin-bottom: 32px;
+    }
+    .features h2 { font-size: 18px; color: #333; margin-bottom: 12px; }
+    .features ul { list-style: none; }
+    .features li {
+      padding: 8px 0;
+      color: #555;
+      font-size: 15px;
+    }
+    .features li::before {
+      content: "✓ ";
+      color: #6c63ff;
+      font-weight: bold;
+    }
+    .contact {
+      border-top: 1px solid #eee;
+      padding-top: 24px;
+      color: #888;
+      font-size: 14px;
+    }
+    .contact a { color: #6c63ff; text-decoration: none; }
+    .badge {
+      display: inline-block;
+      background: #f0f0ff;
+      color: #6c63ff;
+      padding: 6px 16px;
+      border-radius: 20px;
+      font-size: 13px;
+      margin-bottom: 24px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">📊</div>
+    <h1>サブトラ</h1>
+    <p class="subtitle">SubTora - Subscription Tracker</p>
+    <span class="badge">iOS App</span>
+    <p class="description">
+      毎月のサブスクリプションを簡単に管理できるiOSアプリです。<br>
+      支出の見える化で、無駄な出費を見つけましょう。
+    </p>
+    <div class="features">
+      <h2>主な機能</h2>
+      <ul>
+        <li>サブスクリプションの一覧管理</li>
+        <li>月額・年額の支払い合計を自動計算</li>
+        <li>更新日のリマインダー通知</li>
+        <li>カテゴリ別の支出分析</li>
+      </ul>
+    </div>
+    <div class="features">
+      <h2>プレミアムプラン</h2>
+      <ul>
+        <li>月額プラン: ¥580/月（7日間無料トライアル）</li>
+        <li>年額プラン: ¥3,300/年</li>
+        <li>買い切りプラン: ¥4,500（一度の購入で永久利用）</li>
+      </ul>
+    </div>
+    <div class="contact">
+      <p>お問い合わせ: <a href="mailto:support@subtora-app.com">support@subtora-app.com</a></p>
+      <p style="margin-top: 8px;">&copy; 2026 サブトラ</p>
+    </div>
+  </div>
+</body>
+</html>
